@@ -1,111 +1,111 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="TN TODO NOTICIA" group-title="tv",TN TODO NOTICIA
+#EXTINF:-1 group-title="tv",TN TODO NOTICIA
 https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8
-#EXTINF:-1 tvg-name="A24" group-title="tv",A24
+#EXTINF:-1 group-title="tv",A24
 https://dalive.site:443/348189/tzTj6Me2wT/272055
-#EXTINF:-1 tvg-name="C5N" group-title="tv",C5N
+#EXTINF:-1 group-title="tv",C5N
 https://dalive.site:443/348189/tzTj6Me2wT/272077
-#EXTINF:-1 tvg-name="la nación" group-title="tv",la nación
+#EXTINF:-1 group-title="tv",la nación
 https://locale1.miotv.cc:8443/WFJobG5hOCtUSHh5VVpDQWJmL2tsemtuQ0VtMEFLbjh1aUZXUzNaUWRsTk9BRnkySGhNMzhreTlWL2ZMWE1IU1ROV1M0cVJBUVBheVhUUFFwdE03cXE1UEFBWDkzcEtRaktNWURtblNOVWRXOVhyMnFWVFlmaWZ0bjBMVDl3QzhQditGcjB5T1NEREdETys0ME1BT1BVbVR5a1IzZis4c1FTcUg0aW5NOHR3OG5DRG93eEJaa0RaZFBmOUVSaklzbHI3c2tSMGNUdU1nTnFrMUx1NnMxVlEvRFdsK2pCMlg5aFJDUUppbitHTElEZU83T2s1TERFWkpBWkYvZjB0alZScUYwdi9MV2paMHBYN09FS05kYThwZVlNN3JSb296RWh6dEJmWGdHaWorZndaVVBoRHJIdjVFd3JjSThueTlvOWk2SU9rb2NPZWNaVSs2YlptUm9BPT0
-#EXTINF:-1 tvg-name="canal 26" group-title="tv",canal 26
+#EXTINF:-1 group-title="tv",canal 26
 https://dalive.site:443/348189/tzTj6Me2wT/272058
-#EXTINF:-1 tvg-name="Teletur" group-title="tv",Teletur
+#EXTINF:-1 group-title="tv",Teletur
 https://cdnfox.hostlagarto.com/teleturtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="club Europa" group-title="tv",club Europa
+#EXTINF:-1 group-title="tv",club Europa
 https://dalive.site:443/348189/tzTj6Me2wT/187237
-#EXTINF:-1 tvg-name="LAS ESTRELLAS" group-title="tv",LAS ESTRELLAS
+#EXTINF:-1 group-title="tv",LAS ESTRELLAS
 http://181.78.208.254:8080/play/a0f5/index.m3u8
-#EXTINF:-1 tvg-name="EL NUEVE" group-title="tv",EL NUEVE
+#EXTINF:-1 group-title="tv",EL NUEVE
 https://dalive.site:443/348189/tzTj6Me2wT/272040
-#EXTINF:-1 tvg-name="el garaje TV" group-title="tv",el garaje TV
+#EXTINF:-1 group-title="tv",el garaje TV
 https://dalive.site:443/348189/tzTj6Me2wT/272060
-#EXTINF:-1 tvg-name="TELEFE" group-title="tv",TELEFE
+#EXTINF:-1 group-title="tv",TELEFE
 https://dalive.site:443/348189/tzTj6Me2wT/272042
-#EXTINF:-1 tvg-name="América TV" group-title="tv",América TV
+#EXTINF:-1 group-title="tv",América TV
 https://dalive.site:443/348189/tzTj6Me2wT/272039
-#EXTINF:-1 tvg-name="EL TRECE" group-title="tv",EL TRECE
+#EXTINF:-1 group-title="tv",EL TRECE
 http://167.249.29.104:8000/play/a089/index.m3u8
-#EXTINF:-1 tvg-name="ESPN premium" group-title="tv",ESPN premium
+#EXTINF:-1 group-title="tv",ESPN premium
 https://dalive.site:443/348189/tzTj6Me2wT/243086
-#EXTINF:-1 tvg-name="ESPN 2" group-title="tv",ESPN 2
+#EXTINF:-1 group-title="tv",ESPN 2
 https://dalive.site:443/348189/tzTj6Me2wT/316068
-#EXTINF:-1 tvg-name="ESPN 3" group-title="tv",ESPN 3
+#EXTINF:-1 group-title="tv",ESPN 3
 http://31.43.191.125:8080/restream/restream/4759
-#EXTINF:-1 tvg-name="tyc sport" group-title="tv",tyc sport
+#EXTINF:-1 group-title="tv",tyc sport
 https://dalive.site:443/348189/tzTj6Me2wT/272073
-#EXTINF:-1 tvg-name="Fox sport 2" group-title="tv",Fox sport 2
+#EXTINF:-1 group-title="tv",Fox sport 2
 https://dalive.site:443/348189/tzTj6Me2wT/316068
-#EXTINF:-1 tvg-name="CARTOON NETWORK" group-title="tv",CARTOON NETWORK
+#EXTINF:-1 group-title="tv",CARTOON NETWORK
 http://181.78.208.254:8080/play/a0i8/index.m3u8
-#EXTINF:-1 tvg-name="Discovery kids" group-title="tv",Discovery kids
+#EXTINF:-1 group-title="tv",Discovery kids
 https://dalive.site:443/348189/tzTj6Me2wT/1819
-#EXTINF:-1 tvg-name="DISNEY JR" group-title="tv",DISNEY JR
+#EXTINF:-1 group-title="tv",DISNEY JR
 https://dalive.site:443/348189/tzTj6Me2wT/1823
-#EXTINF:-1 tvg-name="nickelodeon" group-title="tv",nickelodeon
+#EXTINF:-1 group-title="tv",nickelodeon
 http://181.78.208.254:8080/play/a0jm/index.m3u8
-#EXTINF:-1 tvg-name="TNT" group-title="tv",TNT
+#EXTINF:-1 group-title="tv",TNT
 https://dalive.site:443/348189/tzTj6Me2wT/187182
-#EXTINF:-1 tvg-name="CINECANAL" group-title="tv",CINECANAL
+#EXTINF:-1 group-title="tv",CINECANAL
 https://dalive.site:443/348189/tzTj6Me2wT/187188
-#EXTINF:-1 tvg-name="Golden premier" group-title="tv",Golden premier
+#EXTINF:-1 group-title="tv",Golden premier
 https://dalive.site:443/348189/tzTj6Me2wT/187222
-#EXTINF:-1 tvg-name="SPACE" group-title="tv",SPACE
+#EXTINF:-1 group-title="tv",SPACE
 https://dalive.site:443/348189/tzTj6Me2wT/187209
-#EXTINF:-1 tvg-name="STAR CHANNEL" group-title="tv",STAR CHANNEL
+#EXTINF:-1 group-title="tv",STAR CHANNEL
 http://167.249.29.108:8000/play/a07x/index.m3u8
-#EXTINF:-1 tvg-name="AYE" group-title="tv",AYE
+#EXTINF:-1 group-title="tv",AYE
 https://dalive.site:443/348189/tzTj6Me2wT/187156
-#EXTINF:-1 tvg-name="HBO 2" group-title="tv",HBO 2
+#EXTINF:-1 group-title="tv",HBO 2
 https://dalive.site:443/348189/tzTj6Me2wT/420359
-#EXTINF:-1 tvg-name="hbo family" group-title="tv",hbo family
+#EXTINF:-1 group-title="tv",hbo family
 https://dalive.site:443/348189/tzTj6Me2wT/187173
-#EXTINF:-1 tvg-name="FX" group-title="tv",FX
+#EXTINF:-1 group-title="tv",FX
 http://167.249.29.108:8000/play/a07u/index.m3u8
-#EXTINF:-1 tvg-name="AXN" group-title="tv",AXN
+#EXTINF:-1 group-title="tv",AXN
 http://167.249.29.108:8000/play/a0ah/index.m3u8
-#EXTINF:-1 tvg-name="TNT SERIES" group-title="tv",TNT SERIES
+#EXTINF:-1 group-title="tv",TNT SERIES
 http://167.249.29.108:8000/play/a094/index.m3u8
-#EXTINF:-1 tvg-name="PASIONES" group-title="tv",PASIONES
+#EXTINF:-1 group-title="tv",PASIONES
 http://167.249.29.104:8000/play/a09n/index.m3u8
-#EXTINF:-1 tvg-name="TNT novelas" group-title="tv",TNT novelas
+#EXTINF:-1 group-title="tv",TNT novelas
 http://181.78.208.254:8080/play/a0fh/index.m3u8
-#EXTINF:-1 tvg-name="SONY CHANNEL" group-title="tv",SONY CHANNEL
+#EXTINF:-1 group-title="tv",SONY CHANNEL
 https://dalive.site:443/348189/tzTj6Me2wT/187198
-#EXTINF:-1 tvg-name="SONY MOVIE" group-title="tv",SONY MOVIE
+#EXTINF:-1 group-title="tv",SONY MOVIE
 http://167.249.29.108:8000/play/a08p/index.m3u8
-#EXTINF:-1 tvg-name="cine películas plus" group-title="tv",cine películas plus
+#EXTINF:-1 group-title="tv",cine películas plus
 https://dalive.site:443/348189/tzTj6Me2wT/200928
-#EXTINF:-1 tvg-name="WARNER" group-title="tv",WARNER
+#EXTINF:-1 group-title="tv",WARNER
 https://dalive.site:443/348189/tzTj6Me2wT/187195
-#EXTINF:-1 tvg-name="AMC" group-title="tv",AMC
+#EXTINF:-1 group-title="tv",AMC
 http://167.249.29.104:8000/play/a093/index.m3u8
-#EXTINF:-1 tvg-name="ANIMAL PLANET" group-title="tv",ANIMAL PLANET
+#EXTINF:-1 group-title="tv",ANIMAL PLANET
 https://dalive.site:443/348189/tzTj6Me2wT/269978
-#EXTINF:-1 tvg-name="history channel" group-title="tv",history channel
+#EXTINF:-1 group-title="tv",history channel
 http://167.249.29.108:8000/play/a0aa/index.m3u8
-#EXTINF:-1 tvg-name="NAT GEO" group-title="tv",NAT GEO
+#EXTINF:-1 group-title="tv",NAT GEO
 http://181.78.208.254:8080/play/a0fk/index.m3u8
-#EXTINF:-1 tvg-name="universal channel" group-title="tv",universal channel
+#EXTINF:-1 group-title="tv",universal channel
 http://167.249.29.108:8000/play/a08w/index.m3u8
-#EXTINF:-1 tvg-name="los Simpson  24/7" group-title="tv",los Simpson  24/7
+#EXTINF:-1 group-title="tv",los Simpson  24/7
 https://dalive.site:443/348189/tzTj6Me2wT/479387
-#EXTINF:-1 tvg-name="La pantera Rosa 24/7" group-title="tv",La pantera Rosa 24/7
+#EXTINF:-1 group-title="tv",La pantera Rosa 24/7
 https://dalive.site:443/348189/tzTj6Me2wT/479470
-#EXTINF:-1 tvg-name="Tom y Jerry 24/7" group-title="tv",Tom y Jerry 24/7
+#EXTINF:-1 group-title="tv",Tom y Jerry 24/7
 https://dalive.site:443/348189/tzTj6Me2wT/479406
-#EXTINF:-1 tvg-name="los magníficos 24/7" group-title="tv",los magníficos 24/7
+#EXTINF:-1 group-title="tv",los magníficos 24/7
 https://dalive.site:443/348189/tzTj6Me2wT/462931
-#EXTINF:-1 tvg-name="cn23 HD" group-title="tv",cn23 HD
+#EXTINF:-1 group-title="tv",cn23 HD
 https://dalive.site:443/348189/tzTj6Me2wT/272056
-#EXTINF:-1 tvg-name="la niñera 24/7" group-title="tv",la niñera 24/7
+#EXTINF:-1 group-title="tv",la niñera 24/7
 https://generador.nubservices.com/api/pluto/playlist/6aa960fa5532ad57085cf7e4.m3u8?country=AR&token=6f4f81f717980403115b95675b0ab34470bef2537f8eacbe
-#EXTINF:-1 tvg-name="Chespirito 24/7" group-title="tv",Chespirito 24/7
+#EXTINF:-1 group-title="tv",Chespirito 24/7
 https://dalive.site:443/348189/tzTj6Me2wT/462925
-#EXTINF:-1 tvg-name="soy 101 24/7" group-title="tv",soy 101 24/7
+#EXTINF:-1 group-title="tv",soy 101 24/7
 https://dalive.site:443/348189/tzTj6Me2wT/479472
-#EXTINF:-1 tvg-name="el príncipe del rap 24/7" group-title="tv",el príncipe del rap 24/7
+#EXTINF:-1 group-title="tv",el príncipe del rap 24/7
 https://dalive.site:443/348189/tzTj6Me2wT/479430
-#EXTINF:-1 tvg-name="ALF 24/7" group-title="tv",ALF 24/7
+#EXTINF:-1 group-title="tv",ALF 24/7
 https://dalive.site:443/348189/tzTj6Me2wT/479485
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/gzAc9X9HNaITD0GKvjlpvDBIXsb.jpg" group-title="Película",Sentencia De Muerte [1990]
 https://dalive.site:443/movie/348189/tzTj6Me2wT/350589.mp4
@@ -8235,425 +8235,289 @@ https://dalive.site:443/movie/348189/tzTj6Me2wT/471656.mp4
 https://dalive.site:443/movie/348189/tzTj6Me2wT/195832.mkv
 #EXTINF:-1 tvg-logo="http://image.tmdb.org/t/p/w600_and_h900_bestv2/kRnyUO5FGczz0eZas2NbimYEZDk.jpg" group-title="Película",Patrulla Nocturna [2026]
 https://dalive.site:443/movie/348189/tzTj6Me2wT/449065.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E01
-https://dalive.site:443/series/348189/tzTj6Me2wT/496359.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E02
-https://dalive.site:443/series/348189/tzTj6Me2wT/496360.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E03
-https://dalive.site:443/series/348189/tzTj6Me2wT/496361.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E04
-https://dalive.site:443/series/348189/tzTj6Me2wT/496362.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E05
-https://dalive.site:443/series/348189/tzTj6Me2wT/496363.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E06
-https://dalive.site:443/series/348189/tzTj6Me2wT/496364.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E07
-https://dalive.site:443/series/348189/tzTj6Me2wT/496365.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E08
-https://dalive.site:443/series/348189/tzTj6Me2wT/496366.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E09
-https://dalive.site:443/series/348189/tzTj6Me2wT/496367.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E10
-https://dalive.site:443/series/348189/tzTj6Me2wT/496368.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E11
-https://dalive.site:443/series/348189/tzTj6Me2wT/496369.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E12
-https://dalive.site:443/series/348189/tzTj6Me2wT/496370.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E13
-https://dalive.site:443/series/348189/tzTj6Me2wT/496371.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E14
-https://dalive.site:443/series/348189/tzTj6Me2wT/496372.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E15
-https://dalive.site:443/series/348189/tzTj6Me2wT/496373.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E16
-https://dalive.site:443/series/348189/tzTj6Me2wT/496374.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E17
-https://dalive.site:443/series/348189/tzTj6Me2wT/496375.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S01E18
-https://dalive.site:443/series/348189/tzTj6Me2wT/496376.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E01
-https://dalive.site:443/series/348189/tzTj6Me2wT/496377.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E02
-https://dalive.site:443/series/348189/tzTj6Me2wT/496378.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E03
-https://dalive.site:443/series/348189/tzTj6Me2wT/496379.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E04
-https://dalive.site:443/series/348189/tzTj6Me2wT/496380.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E05
-https://dalive.site:443/series/348189/tzTj6Me2wT/496381.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E06
-https://dalive.site:443/series/348189/tzTj6Me2wT/496382.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E07
-https://dalive.site:443/series/348189/tzTj6Me2wT/496383.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E08
-https://dalive.site:443/series/348189/tzTj6Me2wT/496384.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E09
-https://dalive.site:443/series/348189/tzTj6Me2wT/496385.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E10
-https://dalive.site:443/series/348189/tzTj6Me2wT/496386.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E11
-https://dalive.site:443/series/348189/tzTj6Me2wT/496387.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E12
-https://dalive.site:443/series/348189/tzTj6Me2wT/496388.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E13
-https://dalive.site:443/series/348189/tzTj6Me2wT/496389.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E14
-https://dalive.site:443/series/348189/tzTj6Me2wT/496390.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E15
-https://dalive.site:443/series/348189/tzTj6Me2wT/496391.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E16
-https://dalive.site:443/series/348189/tzTj6Me2wT/496392.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E17
-https://dalive.site:443/series/348189/tzTj6Me2wT/496393.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E18
-https://dalive.site:443/series/348189/tzTj6Me2wT/496394.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E19
-https://dalive.site:443/series/348189/tzTj6Me2wT/496395.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E20
-https://dalive.site:443/series/348189/tzTj6Me2wT/496396.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E21
-https://dalive.site:443/series/348189/tzTj6Me2wT/496397.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E22
-https://dalive.site:443/series/348189/tzTj6Me2wT/496398.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S02E23
-https://dalive.site:443/series/348189/tzTj6Me2wT/496399.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E01
-https://dalive.site:443/series/348189/tzTj6Me2wT/496400.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E02
-https://dalive.site:443/series/348189/tzTj6Me2wT/496401.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E03
-https://dalive.site:443/series/348189/tzTj6Me2wT/496402.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E04
-https://dalive.site:443/series/348189/tzTj6Me2wT/496403.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E05
-https://dalive.site:443/series/348189/tzTj6Me2wT/496404.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E06
-https://dalive.site:443/series/348189/tzTj6Me2wT/496405.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E07
-https://dalive.site:443/series/348189/tzTj6Me2wT/496406.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E08
-https://dalive.site:443/series/348189/tzTj6Me2wT/496407.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E09
-https://dalive.site:443/series/348189/tzTj6Me2wT/496408.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E10
-https://dalive.site:443/series/348189/tzTj6Me2wT/496409.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E11
-https://dalive.site:443/series/348189/tzTj6Me2wT/496410.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E12
-https://dalive.site:443/series/348189/tzTj6Me2wT/496411.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E13
-https://dalive.site:443/series/348189/tzTj6Me2wT/496412.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E14
-https://dalive.site:443/series/348189/tzTj6Me2wT/496413.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E15
-https://dalive.site:443/series/348189/tzTj6Me2wT/496414.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E16
-https://dalive.site:443/series/348189/tzTj6Me2wT/496415.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E17
-https://dalive.site:443/series/348189/tzTj6Me2wT/496416.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E18
-https://dalive.site:443/series/348189/tzTj6Me2wT/496417.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E19
-https://dalive.site:443/series/348189/tzTj6Me2wT/496418.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S03E20
-https://dalive.site:443/series/348189/tzTj6Me2wT/496419.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E01
-https://dalive.site:443/series/348189/tzTj6Me2wT/496420.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E02
-https://dalive.site:443/series/348189/tzTj6Me2wT/496421.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E03
-https://dalive.site:443/series/348189/tzTj6Me2wT/496422.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E04
-https://dalive.site:443/series/348189/tzTj6Me2wT/496423.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E05
-https://dalive.site:443/series/348189/tzTj6Me2wT/496424.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E06
-https://dalive.site:443/series/348189/tzTj6Me2wT/496425.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E07
-https://dalive.site:443/series/348189/tzTj6Me2wT/496426.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E08
-https://dalive.site:443/series/348189/tzTj6Me2wT/496427.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E09
-https://dalive.site:443/series/348189/tzTj6Me2wT/496428.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E10
-https://dalive.site:443/series/348189/tzTj6Me2wT/496429.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E11
-https://dalive.site:443/series/348189/tzTj6Me2wT/496430.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E12
-https://dalive.site:443/series/348189/tzTj6Me2wT/496431.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E13
-https://dalive.site:443/series/348189/tzTj6Me2wT/496432.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E14
-https://dalive.site:443/series/348189/tzTj6Me2wT/496433.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E15
-https://dalive.site:443/series/348189/tzTj6Me2wT/496434.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E16
-https://dalive.site:443/series/348189/tzTj6Me2wT/496435.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E17
-https://dalive.site:443/series/348189/tzTj6Me2wT/496436.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E18
-https://dalive.site:443/series/348189/tzTj6Me2wT/496437.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E19
-https://dalive.site:443/series/348189/tzTj6Me2wT/496438.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E20
-https://dalive.site:443/series/348189/tzTj6Me2wT/496439.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E21
-https://dalive.site:443/series/348189/tzTj6Me2wT/496440.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S04E22
-https://dalive.site:443/series/348189/tzTj6Me2wT/496441.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E01
-https://dalive.site:443/series/348189/tzTj6Me2wT/496442.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E02
-https://dalive.site:443/series/348189/tzTj6Me2wT/496443.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E03
-https://dalive.site:443/series/348189/tzTj6Me2wT/496444.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E04
-https://dalive.site:443/series/348189/tzTj6Me2wT/496445.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E05
-https://dalive.site:443/series/348189/tzTj6Me2wT/496446.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E06
-https://dalive.site:443/series/348189/tzTj6Me2wT/496447.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E07
-https://dalive.site:443/series/348189/tzTj6Me2wT/496448.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E08
-https://dalive.site:443/series/348189/tzTj6Me2wT/496449.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E09
-https://dalive.site:443/series/348189/tzTj6Me2wT/496450.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E10
-https://dalive.site:443/series/348189/tzTj6Me2wT/496451.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E11
-https://dalive.site:443/series/348189/tzTj6Me2wT/496452.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E12
-https://dalive.site:443/series/348189/tzTj6Me2wT/496453.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E13
-https://dalive.site:443/series/348189/tzTj6Me2wT/496454.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E14
-https://dalive.site:443/series/348189/tzTj6Me2wT/496455.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E15
-https://dalive.site:443/series/348189/tzTj6Me2wT/496456.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E16
-https://dalive.site:443/series/348189/tzTj6Me2wT/496457.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E17
-https://dalive.site:443/series/348189/tzTj6Me2wT/496458.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E18
-https://dalive.site:443/series/348189/tzTj6Me2wT/496459.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E19
-https://dalive.site:443/series/348189/tzTj6Me2wT/496460.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S05E20
-https://dalive.site:443/series/348189/tzTj6Me2wT/496461.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E01
-https://dalive.site:443/series/348189/tzTj6Me2wT/496462.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E02
-https://dalive.site:443/series/348189/tzTj6Me2wT/496463.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E03
-https://dalive.site:443/series/348189/tzTj6Me2wT/496464.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E04
-https://dalive.site:443/series/348189/tzTj6Me2wT/496465.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E05
-https://dalive.site:443/series/348189/tzTj6Me2wT/496466.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E06
-https://dalive.site:443/series/348189/tzTj6Me2wT/496467.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E07
-https://dalive.site:443/series/348189/tzTj6Me2wT/496468.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E08
-https://dalive.site:443/series/348189/tzTj6Me2wT/496469.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E09
-https://dalive.site:443/series/348189/tzTj6Me2wT/496470.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E10
-https://dalive.site:443/series/348189/tzTj6Me2wT/496471.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E11
-https://dalive.site:443/series/348189/tzTj6Me2wT/496472.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E12
-https://dalive.site:443/series/348189/tzTj6Me2wT/496473.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E13
-https://dalive.site:443/series/348189/tzTj6Me2wT/496474.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E14
-https://dalive.site:443/series/348189/tzTj6Me2wT/496475.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E15
-https://dalive.site:443/series/348189/tzTj6Me2wT/496476.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S06E16
-https://dalive.site:443/series/348189/tzTj6Me2wT/496477.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E01
-https://dalive.site:443/series/348189/tzTj6Me2wT/496478.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E02
-https://dalive.site:443/series/348189/tzTj6Me2wT/496479.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E03
-https://dalive.site:443/series/348189/tzTj6Me2wT/496480.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E04
-https://dalive.site:443/series/348189/tzTj6Me2wT/496481.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E05
-https://dalive.site:443/series/348189/tzTj6Me2wT/496482.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E06
-https://dalive.site:443/series/348189/tzTj6Me2wT/496483.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E07
-https://dalive.site:443/series/348189/tzTj6Me2wT/496484.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E08
-https://dalive.site:443/series/348189/tzTj6Me2wT/496485.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E09
-https://dalive.site:443/series/348189/tzTj6Me2wT/496486.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E10
-https://dalive.site:443/series/348189/tzTj6Me2wT/496487.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E11
-https://dalive.site:443/series/348189/tzTj6Me2wT/496488.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E12
-https://dalive.site:443/series/348189/tzTj6Me2wT/496489.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E13
-https://dalive.site:443/series/348189/tzTj6Me2wT/496490.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E14
-https://dalive.site:443/series/348189/tzTj6Me2wT/496491.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E15
-https://dalive.site:443/series/348189/tzTj6Me2wT/496492.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E16
-https://dalive.site:443/series/348189/tzTj6Me2wT/496493.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E17
-https://dalive.site:443/series/348189/tzTj6Me2wT/496494.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E18
-https://dalive.site:443/series/348189/tzTj6Me2wT/496495.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E19
-https://dalive.site:443/series/348189/tzTj6Me2wT/496496.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E20
-https://dalive.site:443/series/348189/tzTj6Me2wT/496497.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E21
-https://dalive.site:443/series/348189/tzTj6Me2wT/496498.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S07E22
-https://dalive.site:443/series/348189/tzTj6Me2wT/496499.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E01
-https://dalive.site:443/series/348189/tzTj6Me2wT/496500.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E02
-https://dalive.site:443/series/348189/tzTj6Me2wT/496501.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E03
-https://dalive.site:443/series/348189/tzTj6Me2wT/496502.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E04
-https://dalive.site:443/series/348189/tzTj6Me2wT/496503.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E05
-https://dalive.site:443/series/348189/tzTj6Me2wT/496504.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E06
-https://dalive.site:443/series/348189/tzTj6Me2wT/496505.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E07
-https://dalive.site:443/series/348189/tzTj6Me2wT/496506.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E08
-https://dalive.site:443/series/348189/tzTj6Me2wT/496507.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E09
-https://dalive.site:443/series/348189/tzTj6Me2wT/496508.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E10
-https://dalive.site:443/series/348189/tzTj6Me2wT/496509.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E11
-https://dalive.site:443/series/348189/tzTj6Me2wT/496510.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E12
-https://dalive.site:443/series/348189/tzTj6Me2wT/496511.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E13
-https://dalive.site:443/series/348189/tzTj6Me2wT/496512.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E14
-https://dalive.site:443/series/348189/tzTj6Me2wT/496513.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E15
-https://dalive.site:443/series/348189/tzTj6Me2wT/496514.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E16
-https://dalive.site:443/series/348189/tzTj6Me2wT/496515.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E17
-https://dalive.site:443/series/348189/tzTj6Me2wT/496516.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E18
-https://dalive.site:443/series/348189/tzTj6Me2wT/496517.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E19
-https://dalive.site:443/series/348189/tzTj6Me2wT/496518.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E20
-https://dalive.site:443/series/348189/tzTj6Me2wT/496519.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E21
-https://dalive.site:443/series/348189/tzTj6Me2wT/496520.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S08E22
-https://dalive.site:443/series/348189/tzTj6Me2wT/496521.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S09E01
-https://dalive.site:443/series/348189/tzTj6Me2wT/496522.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S09E02
-https://dalive.site:443/series/348189/tzTj6Me2wT/496523.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S09E03
-https://dalive.site:443/series/348189/tzTj6Me2wT/496524.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S09E04
-https://dalive.site:443/series/348189/tzTj6Me2wT/496525.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S09E05
-https://dalive.site:443/series/348189/tzTj6Me2wT/496526.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S09E06
-https://dalive.site:443/series/348189/tzTj6Me2wT/496527.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S09E07
-https://dalive.site:443/series/348189/tzTj6Me2wT/496528.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S09E08
-https://dalive.site:443/series/348189/tzTj6Me2wT/496529.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S09E09
-https://dalive.site:443/series/348189/tzTj6Me2wT/496530.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S09E10
-https://dalive.site:443/series/348189/tzTj6Me2wT/496531.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S09E11
-https://dalive.site:443/series/348189/tzTj6Me2wT/496532.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S09E12
-https://dalive.site:443/series/348189/tzTj6Me2wT/496533.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S09E13
-https://dalive.site:443/series/348189/tzTj6Me2wT/496534.mkv
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E01
-https://dalive.site:443/series/348189/tzTj6Me2wT/496535.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E02
-https://dalive.site:443/series/348189/tzTj6Me2wT/496536.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E03
-https://dalive.site:443/series/348189/tzTj6Me2wT/496537.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E04
-https://dalive.site:443/series/348189/tzTj6Me2wT/496538.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E05
-https://dalive.site:443/series/348189/tzTj6Me2wT/496539.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E06
-https://dalive.site:443/series/348189/tzTj6Me2wT/496540.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E10
-https://dalive.site:443/series/348189/tzTj6Me2wT/496544.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E11
-https://dalive.site:443/series/348189/tzTj6Me2wT/496545.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E12
-https://dalive.site:443/series/348189/tzTj6Me2wT/496546.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E13
-https://dalive.site:443/series/348189/tzTj6Me2wT/496547.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E14
-https://dalive.site:443/series/348189/tzTj6Me2wT/496548.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E15
-https://dalive.site:443/series/348189/tzTj6Me2wT/496549.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E16
-https://dalive.site:443/series/348189/tzTj6Me2wT/496550.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E17
-https://dalive.site:443/series/348189/tzTj6Me2wT/496551.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E18
-https://dalive.site:443/series/348189/tzTj6Me2wT/496552.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E20
-https://dalive.site:443/series/348189/tzTj6Me2wT/496554.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E21
-https://dalive.site:443/series/348189/tzTj6Me2wT/496555.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S10E22
-https://dalive.site:443/series/348189/tzTj6Me2wT/496556.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E01
-https://dalive.site:443/series/348189/tzTj6Me2wT/496557.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E02
-https://dalive.site:443/series/348189/tzTj6Me2wT/496558.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E03
-https://dalive.site:443/series/348189/tzTj6Me2wT/496559.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E05
-https://dalive.site:443/series/348189/tzTj6Me2wT/496561.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E06
-https://dalive.site:443/series/348189/tzTj6Me2wT/496562.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E07
-https://dalive.site:443/series/348189/tzTj6Me2wT/496563.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E09
-https://dalive.site:443/series/348189/tzTj6Me2wT/496565.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E12
-https://dalive.site:443/series/348189/tzTj6Me2wT/496568.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E13
-https://dalive.site:443/series/348189/tzTj6Me2wT/496569.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E14
-https://dalive.site:443/series/348189/tzTj6Me2wT/496570.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E15
-https://dalive.site:443/series/348189/tzTj6Me2wT/496571.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E16
-https://dalive.site:443/series/348189/tzTj6Me2wT/496572.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E17
-https://dalive.site:443/series/348189/tzTj6Me2wT/496573.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E18
-https://dalive.site:443/series/348189/tzTj6Me2wT/496574.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E19
-https://dalive.site:443/series/348189/tzTj6Me2wT/496575.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E20
-https://dalive.site:443/series/348189/tzTj6Me2wT/496576.mp4
-#EXTINF:-1 tvg-name="Chicago Med" tvg-logo="https://image.tmdb.org/t/p/w500/s55mHZ5q68IUtRsQdy2oC3nPpG7.jpg" group-title="Series",Chicago Med - S11E21
-https://dalive.site:443/series/348189/tzTj6Me2wT/496577.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E01
+https://dalive.site:443/series/348189/tzTj6Me2wT/214966.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E02
+https://dalive.site:443/series/348189/tzTj6Me2wT/214977.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E03
+https://dalive.site:443/series/348189/tzTj6Me2wT/214988.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E04
+https://dalive.site:443/series/348189/tzTj6Me2wT/214999.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E05
+https://dalive.site:443/series/348189/tzTj6Me2wT/215010.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E06
+https://dalive.site:443/series/348189/tzTj6Me2wT/215021.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E07
+https://dalive.site:443/series/348189/tzTj6Me2wT/215032.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E08
+https://dalive.site:443/series/348189/tzTj6Me2wT/215043.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E09
+https://dalive.site:443/series/348189/tzTj6Me2wT/215049.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E10
+https://dalive.site:443/series/348189/tzTj6Me2wT/214967.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E11
+https://dalive.site:443/series/348189/tzTj6Me2wT/214968.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E12
+https://dalive.site:443/series/348189/tzTj6Me2wT/214969.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E13
+https://dalive.site:443/series/348189/tzTj6Me2wT/214970.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E14
+https://dalive.site:443/series/348189/tzTj6Me2wT/214971.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E15
+https://dalive.site:443/series/348189/tzTj6Me2wT/214972.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E16
+https://dalive.site:443/series/348189/tzTj6Me2wT/214973.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E17
+https://dalive.site:443/series/348189/tzTj6Me2wT/214974.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E18
+https://dalive.site:443/series/348189/tzTj6Me2wT/214975.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E19
+https://dalive.site:443/series/348189/tzTj6Me2wT/214976.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E20
+https://dalive.site:443/series/348189/tzTj6Me2wT/214978.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E21
+https://dalive.site:443/series/348189/tzTj6Me2wT/214979.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E22
+https://dalive.site:443/series/348189/tzTj6Me2wT/214980.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E23
+https://dalive.site:443/series/348189/tzTj6Me2wT/214981.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E24
+https://dalive.site:443/series/348189/tzTj6Me2wT/214982.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E25
+https://dalive.site:443/series/348189/tzTj6Me2wT/214983.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E26
+https://dalive.site:443/series/348189/tzTj6Me2wT/214984.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E27
+https://dalive.site:443/series/348189/tzTj6Me2wT/214985.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E28
+https://dalive.site:443/series/348189/tzTj6Me2wT/214986.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E29
+https://dalive.site:443/series/348189/tzTj6Me2wT/214987.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E30
+https://dalive.site:443/series/348189/tzTj6Me2wT/214989.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E31
+https://dalive.site:443/series/348189/tzTj6Me2wT/214990.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E32
+https://dalive.site:443/series/348189/tzTj6Me2wT/214991.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E33
+https://dalive.site:443/series/348189/tzTj6Me2wT/214992.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E34
+https://dalive.site:443/series/348189/tzTj6Me2wT/214993.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E35
+https://dalive.site:443/series/348189/tzTj6Me2wT/214994.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E36
+https://dalive.site:443/series/348189/tzTj6Me2wT/214995.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E37
+https://dalive.site:443/series/348189/tzTj6Me2wT/214996.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E38
+https://dalive.site:443/series/348189/tzTj6Me2wT/214997.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E39
+https://dalive.site:443/series/348189/tzTj6Me2wT/214998.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E40
+https://dalive.site:443/series/348189/tzTj6Me2wT/215000.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E41
+https://dalive.site:443/series/348189/tzTj6Me2wT/215001.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E42
+https://dalive.site:443/series/348189/tzTj6Me2wT/215002.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E43
+https://dalive.site:443/series/348189/tzTj6Me2wT/215003.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E44
+https://dalive.site:443/series/348189/tzTj6Me2wT/215004.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E45
+https://dalive.site:443/series/348189/tzTj6Me2wT/215005.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E46
+https://dalive.site:443/series/348189/tzTj6Me2wT/215006.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E47
+https://dalive.site:443/series/348189/tzTj6Me2wT/215007.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E48
+https://dalive.site:443/series/348189/tzTj6Me2wT/215008.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E49
+https://dalive.site:443/series/348189/tzTj6Me2wT/215009.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E50
+https://dalive.site:443/series/348189/tzTj6Me2wT/215011.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E51
+https://dalive.site:443/series/348189/tzTj6Me2wT/215012.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E52
+https://dalive.site:443/series/348189/tzTj6Me2wT/215013.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E53
+https://dalive.site:443/series/348189/tzTj6Me2wT/215014.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E54
+https://dalive.site:443/series/348189/tzTj6Me2wT/215015.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E55
+https://dalive.site:443/series/348189/tzTj6Me2wT/215016.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E56
+https://dalive.site:443/series/348189/tzTj6Me2wT/215017.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E57
+https://dalive.site:443/series/348189/tzTj6Me2wT/215018.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E58
+https://dalive.site:443/series/348189/tzTj6Me2wT/215019.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E59
+https://dalive.site:443/series/348189/tzTj6Me2wT/215020.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E60
+https://dalive.site:443/series/348189/tzTj6Me2wT/215022.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E61
+https://dalive.site:443/series/348189/tzTj6Me2wT/215023.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E61
+https://dalive.site:443/series/348189/tzTj6Me2wT/215034.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E62
+https://dalive.site:443/series/348189/tzTj6Me2wT/215024.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E63
+https://dalive.site:443/series/348189/tzTj6Me2wT/215025.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E64
+https://dalive.site:443/series/348189/tzTj6Me2wT/215026.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E65
+https://dalive.site:443/series/348189/tzTj6Me2wT/215027.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E66
+https://dalive.site:443/series/348189/tzTj6Me2wT/215028.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E67
+https://dalive.site:443/series/348189/tzTj6Me2wT/215029.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E68
+https://dalive.site:443/series/348189/tzTj6Me2wT/215030.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E69
+https://dalive.site:443/series/348189/tzTj6Me2wT/215031.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E70
+https://dalive.site:443/series/348189/tzTj6Me2wT/215033.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E72
+https://dalive.site:443/series/348189/tzTj6Me2wT/215035.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E73
+https://dalive.site:443/series/348189/tzTj6Me2wT/215036.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E74
+https://dalive.site:443/series/348189/tzTj6Me2wT/215037.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E75
+https://dalive.site:443/series/348189/tzTj6Me2wT/215038.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E76
+https://dalive.site:443/series/348189/tzTj6Me2wT/215039.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E77
+https://dalive.site:443/series/348189/tzTj6Me2wT/215040.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E78
+https://dalive.site:443/series/348189/tzTj6Me2wT/215041.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E79
+https://dalive.site:443/series/348189/tzTj6Me2wT/215042.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E80
+https://dalive.site:443/series/348189/tzTj6Me2wT/215044.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E81
+https://dalive.site:443/series/348189/tzTj6Me2wT/215045.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E82
+https://dalive.site:443/series/348189/tzTj6Me2wT/215046.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E83
+https://dalive.site:443/series/348189/tzTj6Me2wT/215047.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S01E84
+https://dalive.site:443/series/348189/tzTj6Me2wT/215048.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E01
+https://dalive.site:443/series/348189/tzTj6Me2wT/215050.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E02
+https://dalive.site:443/series/348189/tzTj6Me2wT/215051.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E03
+https://dalive.site:443/series/348189/tzTj6Me2wT/215052.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E04
+https://dalive.site:443/series/348189/tzTj6Me2wT/215053.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E05
+https://dalive.site:443/series/348189/tzTj6Me2wT/215054.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E06
+https://dalive.site:443/series/348189/tzTj6Me2wT/215055.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E07
+https://dalive.site:443/series/348189/tzTj6Me2wT/215056.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E08
+https://dalive.site:443/series/348189/tzTj6Me2wT/215057.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E09
+https://dalive.site:443/series/348189/tzTj6Me2wT/215058.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E10
+https://dalive.site:443/series/348189/tzTj6Me2wT/215059.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E11
+https://dalive.site:443/series/348189/tzTj6Me2wT/215060.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E12
+https://dalive.site:443/series/348189/tzTj6Me2wT/215061.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E13
+https://dalive.site:443/series/348189/tzTj6Me2wT/215062.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E14
+https://dalive.site:443/series/348189/tzTj6Me2wT/215063.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E15
+https://dalive.site:443/series/348189/tzTj6Me2wT/215064.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E16
+https://dalive.site:443/series/348189/tzTj6Me2wT/215065.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E17
+https://dalive.site:443/series/348189/tzTj6Me2wT/215066.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E18
+https://dalive.site:443/series/348189/tzTj6Me2wT/215067.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E19
+https://dalive.site:443/series/348189/tzTj6Me2wT/215068.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E20
+https://dalive.site:443/series/348189/tzTj6Me2wT/215069.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E21
+https://dalive.site:443/series/348189/tzTj6Me2wT/215070.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E22
+https://dalive.site:443/series/348189/tzTj6Me2wT/215071.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E23
+https://dalive.site:443/series/348189/tzTj6Me2wT/215072.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E24
+https://dalive.site:443/series/348189/tzTj6Me2wT/215073.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E24
+https://dalive.site:443/series/348189/tzTj6Me2wT/215083.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E25
+https://dalive.site:443/series/348189/tzTj6Me2wT/215074.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E26
+https://dalive.site:443/series/348189/tzTj6Me2wT/215075.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E27
+https://dalive.site:443/series/348189/tzTj6Me2wT/215076.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E28
+https://dalive.site:443/series/348189/tzTj6Me2wT/215077.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E29
+https://dalive.site:443/series/348189/tzTj6Me2wT/215078.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E30
+https://dalive.site:443/series/348189/tzTj6Me2wT/215079.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E31
+https://dalive.site:443/series/348189/tzTj6Me2wT/215080.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E32
+https://dalive.site:443/series/348189/tzTj6Me2wT/215081.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E33
+https://dalive.site:443/series/348189/tzTj6Me2wT/215082.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E35
+https://dalive.site:443/series/348189/tzTj6Me2wT/215084.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E36
+https://dalive.site:443/series/348189/tzTj6Me2wT/215085.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E37
+https://dalive.site:443/series/348189/tzTj6Me2wT/215086.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E38
+https://dalive.site:443/series/348189/tzTj6Me2wT/215087.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E39
+https://dalive.site:443/series/348189/tzTj6Me2wT/215088.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E40
+https://dalive.site:443/series/348189/tzTj6Me2wT/215089.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E41
+https://dalive.site:443/series/348189/tzTj6Me2wT/215090.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E42
+https://dalive.site:443/series/348189/tzTj6Me2wT/215091.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E43
+https://dalive.site:443/series/348189/tzTj6Me2wT/215092.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E44
+https://dalive.site:443/series/348189/tzTj6Me2wT/215093.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E45
+https://dalive.site:443/series/348189/tzTj6Me2wT/215094.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E46
+https://dalive.site:443/series/348189/tzTj6Me2wT/215095.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E47
+https://dalive.site:443/series/348189/tzTj6Me2wT/215096.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E48
+https://dalive.site:443/series/348189/tzTj6Me2wT/215097.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E49
+https://dalive.site:443/series/348189/tzTj6Me2wT/215098.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E50
+https://dalive.site:443/series/348189/tzTj6Me2wT/215099.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E51
+https://dalive.site:443/series/348189/tzTj6Me2wT/215100.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E52
+https://dalive.site:443/series/348189/tzTj6Me2wT/215101.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E52
+https://dalive.site:443/series/348189/tzTj6Me2wT/215102.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E54
+https://dalive.site:443/series/348189/tzTj6Me2wT/215103.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E55
+https://dalive.site:443/series/348189/tzTj6Me2wT/215104.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E56
+https://dalive.site:443/series/348189/tzTj6Me2wT/215105.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E57
+https://dalive.site:443/series/348189/tzTj6Me2wT/215106.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E58
+https://dalive.site:443/series/348189/tzTj6Me2wT/215107.mp4
+#EXTINF:-1 tvg-name="Doctor Alí" tvg-logo="https://image.tmdb.org/t/p/w500/yAUXj0sHwsWEmIMWEUD0oBzLRIM.jpg" group-title="Series",Doctor Alí - S02E59
+https://dalive.site:443/series/348189/tzTj6Me2wT/215108.mp4
